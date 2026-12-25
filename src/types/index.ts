@@ -26,6 +26,7 @@ export interface ClusterMetric {
   k: number;
   totalIntraClusterDistance: number;
   numberOfValidClusters: number;
+  silhouetteScore?: number;
 }
 
 export interface ClusteringResult {

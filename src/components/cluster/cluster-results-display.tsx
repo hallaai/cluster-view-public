@@ -287,7 +287,7 @@ export function ClusterResultsDisplay({ results, isProcessing }: ClusterResultsD
                     />
                     <Line type="monotone" dataKey="silhouetteScore" stroke="var(--color-silhouetteScore)" strokeWidth={2} dot={{ r: 4 }} activeDot={{ r: 6 }} />
                 </RechartsLineChart>
-                </Chart>
+                </ChartContainer>
             ) : (
                 <p className="text-muted-foreground p-4 text-center">No metric data available to display comparison chart. This might occur if no valid clusters were formed for any k value tested.</p>
             )}
